@@ -11,13 +11,12 @@ Headset: put these in the headset's Mods folder, or take them from the Download 
 - `CGNiksCustomMaterialVariants.dll` (this build)
 - `DyeingAPI.dll`, the Quest build of CGNik's DyeingAPI
 - `MateriaLib-Quest.dll`, Circl's own Quest build of MateriaLib, from the v1.4.1 release of https://github.com/Circl-NoE/ATTMateriaLib
-- `MaterialDistributionAPI.dll`, the Quest build. The mod runs without it, but it hides the ore side pouch's cloth cover the way the PC mod does
 
 ```
 /sdcard/Android/data/com.Alta.ATownshipTale/files/MelonLoader/com.Alta.ATownshipTale/Mods/
 ```
 
-Server: CGNik's own PC `CGNiksCustomMaterialVariants.dll` v7 with `DyeingAPI.dll` v8, `MaterialDistributionAPI.dll` v2, `CustomDistributionAPI.dll` v3 and Circl's `MateriaLib.dll`, as always. A Quest is never a server, so this build is the player side only.
+Server: CGNik's own PC `CGNiksCustomMaterialVariants.dll` v7 with `DyeingAPI.dll` v8, `MaterialDistributionAPI.dll` v2, `CustomDistributionAPI.dll` v3 and Circl's `MateriaLib.dll`, as always. A Quest is never a server, so this build is the player side only. The two distribution mods are not needed on a headset.
 
 ## What the player's side does
 
